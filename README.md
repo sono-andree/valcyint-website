@@ -1,61 +1,29 @@
-# VALCY Interactive — Website V4
+# VALCY Interactive — sito ufficiale
 
-Sito statico ufficiale del brand **VALCY Interactive** con direzione visiva **game-first**, ispirata ai pattern editoriali di siti gaming come Epic Games Store e Rockstar Games, ma con codice e identità originali.
+Sito statico HTML/CSS/JavaScript, pubblicato da GitHub su Vercel.
 
-## Cosa include
+## Grafica aggiornata
 
-- Header scuro con VALCY, link diretti e accesso alla sezione launcher.
-- Hero cinematografica a schermo intero con **carousel** STRYKE / Launcher / Studio (autoplay, navigazione manuale, stop su hover/focus e rispetto delle preferenze reduced-motion).
-- Vetrina STRYKE con artwork originale e stato **in sviluppo**.
-- Schede dedicate a progetti, sviluppo e software, senza date/recensioni/funzionalità inventate.
-- Sezione VALCY Launcher con anteprima illustrativa e download configurabile.
-- Sezione studio e footer.
-- Versione responsive da desktop a smartphone.
+- `assets/stryke-official.png`: key art promozionale STRYKE Alpha V1, stile semi-realistico con **Y rossa**. È una grafica promozionale, **non uno screenshot di Unreal Engine**.
+- `assets/launcher-logo.svg`: logo esatto importato dal repository `VALCY-Launcher/src/assets/launcher-logo.svg`.
+- `assets/valcy-logo.svg`: simbolo VALCY Interactive su sfondo trasparente.
+- Rimosso l'artwork vettoriale provvisorio STRYKE da tutte le sezioni, inclusi hero, scheda gioco, news, miniature e preview del launcher.
+- Rimosse le enormi scritte STRYKE sovrapposte alle immagini: il titolo STRYKE è già incorporato nell'artwork ed è mantenuto come titolo accessibile per gli screen reader.
 
-## File
+## Sviluppo locale
 
-- \`index.html\`: contenuti, semantica, collegamenti
-- \`styles.css\`: tutto il design responsive
-- \`site.js\`: slider, navigazione mobile, progress bar e download
-- \`config.js\`: URL .exe installabile, inizialmente disabilitato
-- \`assets/stryke-art.svg\`: artwork concettuale per STRYKE, **non** screenshot del gameplay
-- \`assets/stryke-mark.svg\`: icona originale STRYKE
-- \`assets/valcy-mark.svg\`: marchio originale VALCY
-- \`vercel.json\`: configurazione base di deployment
-
-## Prova locale senza Python
-
-Hai Node.js? Apri PowerShell nella cartella del repository:
-
-\`\`\`powershell
+```powershell
 npx --yes serve .
-\`\`\`
+```
 
-Apri l'indirizzo localhost mostrato dal comando.
+## Vercel
 
-## Pubblicazione su Vercel
+Importa `sono-andree/valcyint-website`. Framework **Other**, Root Directory `./`, build command vuoto. Le push su `main` avviano il deploy quando il progetto è collegato a Git.
 
-1. Apri https://vercel.com/new.
-2. Importa \`sono-andree/valcyint-website\` dal tuo GitHub (il repo è privato).
-3. Framework Preset **Other**, Root Directory \`./\`, build command vuoto.
-4. Avvia il deploy. Se il sito è già collegato a Vercel, verifica che sia avvenuto il redeploy del ramo \`main\`.
+## Download launcher
 
-## Attiva il download
+Il pulsante di download esistente legge `window.VALCY_CONFIG.launcherDownloadUrl` da `config.js`. Questa modifica grafica **non altera** il sistema di download. Pubblica un URL HTTPS reale del setup per attivarlo.
 
-Pubblica e testa il vero installer VALCY Launcher su un hosting HTTPS, poi imposta in \`config.js\`:
+## Nota
 
-\`\`\`js
-window.VALCY_CONFIG = {
-  launcherDownloadUrl: 'https://downloads.DOMINIO-REALE.it/launcher/VALCY-Launcher-Setup.exe'
-};
-\`\`\`
-
-Non inserire l'URL di esempio senza avere il file: altrimenti il pulsante rimane volutamente inattivo.
-
-## Asset game
-
-Prima del lancio sostituisci \`assets/stryke-art.svg\` con key art ufficiale di qualità o screenshot reali catturati da Unreal Engine. L'artwork corrente è una composizione vettoriale originale di **placeholder**, non un'immagine del gioco. Non ripubblicare immagini di titoli Rockstar/Epic come se fossero tue.
-
-## Stato
-
-Progetto statico caricato su GitHub e struttura/collegamenti verificati. Non abbiamo ancora confermato il rendering reale su browser o un installer pubblico. Non c'è backend, account o store/e-commerce.
+Le immagini promozionali AI non devono essere presentate come screenshot autentici del gioco. Utilizza screenshot esportati da Unreal per materiale gameplay.

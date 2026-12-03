@@ -9,7 +9,7 @@
   <meta property="og:title" content="VALCY Interactive | Giochi e Launcher">
   <meta property="og:description" content="Scopri STRYKE e i progetti di VALCY Interactive.">
   <title>VALCY Interactive | Giochi, STRYKE e Launcher</title>
-  <link rel="icon" href="/assets/valcy-mark.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/valcy-logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -24,7 +24,7 @@
 <header class="site-header" id="top">
   <div class="header-inner">
     <a class="brand" href="#top" aria-label="VALCY Interactive, home">
-      <img src="/assets/valcy-mark.svg" width="38" height="38" alt="">
+      <img src="/assets/valcy-logo.svg" width="38" height="38" alt="">
       <span class="brand-type"><strong>VALCY</strong><small>INTERACTIVE</small></span>
     </a>
     <nav id="mainNav" class="main-nav" aria-label="Menu principale">
@@ -46,9 +46,8 @@
         <div class="feature-art feature-art-stryke" aria-hidden="true"></div>
         <div class="feature-shade"></div>
         <div class="feature-inner">
-          <div class="feature-meta"><span class="meta-line"></span> VALCY ORIGINAL <span class="bullet">•</span> WINDOWS PC</div>
           <div class="feature-body">
-            <h1 class="game-logo-lockup"><img src="/assets/stryke-mark.svg" alt="" width="58" height="58"><span>STRYKE</span><i>.</i></h2>
+            <h1 class="sr-only">STRYKE — sparatutto per Windows</h1>
             <div class="feature-status">PROGETTO IN SVILUPPO</div>
             <p>Il nostro primo sparatutto in prima persona. Scopri il mondo di STRYKE e segui la sua evoluzione.</p>
             <a class="button button-white" href="#giochi">SCOPRI STRYKE <span aria-hidden="true">↗</span></a>
@@ -56,13 +55,13 @@
         </div>
       </article>
       <article class="feature-slide" data-slide="1" aria-hidden="true">
-        <div class="feature-art feature-art-launcher" aria-hidden="true"><div class="launch-ring"></div><div class="launch-v">V</div></div>
+        <div class="feature-art feature-art-launcher" aria-hidden="true"><img class="launcher-hero-icon" src="/assets/launcher-logo.svg" alt=""></div>
         <div class="feature-shade"></div>
         <div class="feature-inner">
           <div class="feature-meta"><span class="meta-line"></span> VALCY SOFTWARE <span class="bullet">•</span> WINDOWS PC</div>
           <div class="feature-body">
             <div class="feature-kicker">I TUOI GIOCHI, UN SOLO POSTO.</div>
-            <h2 class="feature-headline">VALCY<br>LAUNCHER<span>.</span></h2>
+            <h2 class="feature-headline">VALCY LAUNCHER</h2>
             <div class="feature-status">DISTRIBUZIONE IN PREPARAZIONE</div>
             <p>Una libreria dedicata ai titoli VALCY: installa e avvia i tuoi giochi attraverso un'unica applicazione.</p>
             <a class="button button-white" href="#launcher">SCOPRI IL LAUNCHER <span aria-hidden="true">↗</span></a>
@@ -70,7 +69,7 @@
         </div>
       </article>
       <article class="feature-slide" data-slide="2" aria-hidden="true">
-        <div class="feature-art feature-art-studio" aria-hidden="true"><div class="studio-letter">V</div></div>
+        <div class="feature-art feature-art-studio" aria-hidden="true"><img class="studio-hero-icon" src="/assets/valcy-logo.svg" alt=""></div>
         <div class="feature-shade"></div>
         <div class="feature-inner">
           <div class="feature-meta"><span class="meta-line"></span> VALCY INTERACTIVE <span class="bullet">•</span> INDEPENDENT STUDIO</div>
@@ -89,9 +88,9 @@
       <div class="feature-controls-inner">
         <div class="slide-count"><span id="currentSlide">01</span> <span class="count-divider">/</span> 03</div>
         <div class="slide-select" role="group" aria-label="Seleziona progetto in evidenza">
-          <button type="button" class="slide-tab is-current" data-target-slide="0" aria-pressed="true"><span class="tab-art tab-stryke">S</span><span><strong>STRYKE</strong><small>IN SVILUPPO</small></span><i class="tab-progress"></i></button>
-          <button type="button" class="slide-tab" data-target-slide="1" aria-pressed="false"><span class="tab-art tab-launcher">V</span><span><strong>VALCY LAUNCHER</strong><small>WINDOWS PC</small></span><i class="tab-progress"></i></button>
-          <button type="button" class="slide-tab" data-target-slide="2" aria-pressed="false"><span class="tab-art tab-studio">V</span><span><strong>VALCY INTERACTIVE</strong><small>IL NOSTRO STUDIO</small></span><i class="tab-progress"></i></button>
+          <button type="button" class="slide-tab is-current" data-target-slide="0" aria-pressed="true"><span class="tab-art tab-stryke" aria-hidden="true"></span><span><strong>STRYKE</strong><small>IN SVILUPPO</small></span><i class="tab-progress"></i></button>
+          <button type="button" class="slide-tab" data-target-slide="1" aria-pressed="false"><span class="tab-art tab-launcher" aria-hidden="true"></span><span><strong>VALCY LAUNCHER</strong><small>WINDOWS PC</small></span><i class="tab-progress"></i></button>
+          <button type="button" class="slide-tab" data-target-slide="2" aria-pressed="false"><span class="tab-art tab-studio" aria-hidden="true"></span><span><strong>VALCY INTERACTIVE</strong><small>IL NOSTRO STUDIO</small></span><i class="tab-progress"></i></button>
         </div>
         <div class="slide-arrows"><button type="button" id="prevSlide" aria-label="Slide precedente">←</button><button type="button" id="nextSlide" aria-label="Slide successiva">→</button></div>
       </div>
@@ -103,7 +102,7 @@
       <div class="section-heading"><div><div class="section-kicker"><span class="red-marker"></span> VALCY GAMES</div><h2 id="gamesTitle">I nostri giochi</h2></div><span class="section-side">01 PROGETTO</span></div>
       <div class="games-grid">
         <a href="#stryke-details" class="big-game-card">
-          <div class="big-card-art"><span class="big-card-label">VALCY ORIGINAL</span><span class="big-card-logo">STRYKE<span>.</span></span></div>
+          <div class="big-card-art"><span class="big-card-label">ALPHA · WINDOWS</span></div>
           <div class="card-footer"><div><strong>STRYKE</strong><p>FPS · PC Windows</p></div><span class="game-state">IN SVILUPPO</span><span class="card-arrow">↗</span></div>
         </a>
         <div class="games-side">
@@ -122,9 +121,9 @@
     <div class="container">
       <div class="section-heading"><div><div class="section-kicker"><span class="red-marker"></span> DALLO STUDIO</div><h2 id="newsTitle">Novità e sviluppo</h2></div><span class="section-side">VALCY INTERACTIVE</span></div>
       <div class="news-grid">
-        <article class="news-card"><a href="#stryke-details"><div class="news-media news-media-one"><span class="news-visual-text">STRYKE</span></div><div class="news-copy"><div class="news-type">PROGETTI <span>·</span> STRYKE</div><h3>Il mondo di STRYKE prende forma</h3><p>Uno sguardo al progetto FPS attualmente in sviluppo.</p><span class="news-arrow">SCOPRI DI PIÙ ↗</span></div></a></article>
-        <article class="news-card"><a href="#launcher"><div class="news-media news-media-two"><span class="news-visual-v">V</span><span class="news-visual-tag">VALCY LAUNCHER</span></div><div class="news-copy"><div class="news-type">SOFTWARE <span>·</span> WINDOWS</div><h3>Una casa per i giochi VALCY</h3><p>Il launcher desktop dedicato alla nostra libreria.</p><span class="news-arrow">SCOPRI DI PIÙ ↗</span></div></a></article>
-        <article class="news-card"><a href="#studio"><div class="news-media news-media-three"><img src="/assets/valcy-mark.svg" width="108" height="108" alt=""><span>VALCY INTERACTIVE</span></div><div class="news-copy"><div class="news-type">STUDIO <span>·</span> VALCY</div><h3>Un nuovo capitolo per VALCY Interactive</h3><p>La visione e i progetti del nostro studio indipendente.</p><span class="news-arrow">SCOPRI DI PIÙ ↗</span></div></a></article>
+        <article class="news-card"><a href="#stryke-details"><div class="news-media news-media-one"></div><div class="news-copy"><div class="news-type">PROGETTI <span>·</span> STRYKE</div><h3>Il mondo di STRYKE prende forma</h3><p>Uno sguardo al progetto FPS attualmente in sviluppo.</p><span class="news-arrow">SCOPRI DI PIÙ ↗</span></div></a></article>
+        <article class="news-card"><a href="#launcher"><div class="news-media news-media-two"><img src="/assets/launcher-logo.svg" width="140" height="140" alt="Logo VALCY Launcher"></div><div class="news-copy"><div class="news-type">SOFTWARE <span>·</span> WINDOWS</div><h3>Una casa per i giochi VALCY</h3><p>Il launcher desktop dedicato alla nostra libreria.</p><span class="news-arrow">SCOPRI DI PIÙ ↗</span></div></a></article>
+        <article class="news-card"><a href="#studio"><div class="news-media news-media-three"><img src="/assets/valcy-logo.svg" width="140" height="140" alt="Logo VALCY Interactive"></div><div class="news-copy"><div class="news-type">STUDIO <span>·</span> VALCY</div><h3>Un nuovo capitolo per VALCY Interactive</h3><p>La visione e i progetti del nostro studio indipendente.</p><span class="news-arrow">SCOPRI DI PIÙ ↗</span></div></a></article>
       </div>
       <p class="news-disclaimer">Queste schede descrivono i progetti in corso; non sono annunci di uscita o recensioni.</p>
     </div>
@@ -135,8 +134,8 @@
     <div class="container launcher-banner-inner">
       <div class="launcher-text"><div class="section-kicker">SOFTWARE VALCY / WINDOWS PC</div><h2 id="launcherTitle">VALCY<br>LAUNCHER<span>.</span></h2><p>La tua libreria VALCY in un unico posto. Scopri i giochi, gestisci le installazioni e avvia STRYKE.</p><div class="launcher-actions"><a class="button button-white is-disabled" id="downloadLauncher" aria-disabled="true" tabindex="-1"><span>SCARICA IL LAUNCHER</span><span aria-hidden="true">↓</span></a><span id="downloadStatus">DOWNLOAD IN PREPARAZIONE</span></div></div>
       <div class="app-preview" aria-label="Anteprima illustrativa del launcher VALCY">
-        <div class="preview-top"><span><img src="/assets/valcy-mark.svg" width="16" height="16" alt=""> VALCY</span><span>— □ ×</span></div>
-        <div class="preview-screen"><div class="preview-left"><span class="selected">⌂ &nbsp; HOME</span><span>▤ &nbsp; LIBRERIA</span><span>↓ &nbsp; DOWNLOAD</span><span>⚙ &nbsp; IMPOSTAZIONI</span></div><div class="preview-main"><small>IN EVIDENZA</small><div class="preview-feature"><span>STRYKE</span><small>IN SVILUPPO</small></div><div class="preview-bottom"><strong>STRYKE</strong><small>FPS · WINDOWS</small></div></div></div>
+        <div class="preview-top"><span><img src="/assets/valcy-logo.svg" width="16" height="16" alt=""> VALCY</span><span>— □ ×</span></div>
+        <div class="preview-screen"><div class="preview-left"><span class="selected">⌂ &nbsp; HOME</span><span>▤ &nbsp; LIBRERIA</span><span>↓ &nbsp; DOWNLOAD</span><span>⚙ &nbsp; IMPOSTAZIONI</span></div><div class="preview-main"><small>IN EVIDENZA</small><div class="preview-feature"><small>STRYKE ALPHA</small></div><div class="preview-bottom"><strong>FPS · WINDOWS</strong><small>VERSIONE ALPHA</small></div></div></div>
       </div>
     </div>
   </section>
@@ -152,7 +151,7 @@
 <footer class="site-footer">
   <div class="container">
     <div class="footer-main">
-      <div class="footer-brand"><a class="brand" href="#top"><img src="/assets/valcy-mark.svg" width="46" height="46" alt=""><span class="brand-type"><strong>VALCY</strong><small>INTERACTIVE</small></span></a><p>Independent game development studio.</p></div>
+      <div class="footer-brand"><a class="brand" href="#top"><img src="/assets/valcy-logo.svg" width="46" height="46" alt=""><span class="brand-type"><strong>VALCY</strong><small>INTERACTIVE</small></span></a><p>Independent game development studio.</p></div>
       <nav class="footer-nav" aria-label="Collegamenti footer"><a href="#giochi">GIOCHI</a><a href="#novita">NOVITÀ</a><a href="#launcher">LAUNCHER</a><a href="#studio">LO STUDIO</a></nav>
     </div>
     <div class="footer-bottom"><span>© <span id="year">2026</span> VALCY INTERACTIVE. TUTTI I DIRITTI RISERVATI.</span><span>INDEPENDENTLY CREATED IN ITALY</span><a href="#top">TORNA SU ↑</a></div>

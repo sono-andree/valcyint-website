@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" fill="none">
+<title>VALCY Launcher</title>
+<rect x="3" y="3" width="250" height="250" rx="56" fill="#111318"/>
+<rect x="3.5" y="3.5" width="249" height="249" rx="55.5" stroke="#42454F"/>
+<path d="M38 66h47l44 100 44-100h45l-69 145h-44L38 66Z" fill="#F4F4F1"/>
+<path d="M173 66h45l-69 145h-44l24-45 44-100Z" fill="#E4A076"/>
+<path d="M129 166 108 121l19-24 23 43-21 26Z" fill="#111318" opacity=".8"/>
+</svg>
