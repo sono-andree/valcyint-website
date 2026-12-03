@@ -107,15 +107,21 @@
     }
   }
 
-  ['stryke', 'launcher'].forEach((product) => {
-    const url = downloadUrl(window.VALCY_CONFIG?.[product + 'DownloadUrl']);
-    document.querySelectorAll('[data-download="' + product + '"]').forEach((link) => {
-      if (url) {
-        link.href = url;
-        link.hidden = false;
-      }
-    });
-    const status = document.querySelector('[data-download-status="' + product + '"]');
-    status.hidden = Boolean(url);
+  // STRYKE si installa tramite VALCY Launcher, non dallo ZIP diretto.
+  const launcherUrl = downloadUrl(window.VALCY_CONFIG?.launcherDownloadUrl);
+  document.querySelectorAll('[data-download="stryke"]').forEach((link) => {
+    link.href = '#launcher';
+    link.hidden = false;
   });
+  const strykeStatus = document.querySelector('[data-download-status="stryke"]');
+  if (strykeStatus) strykeStatus.hidden = true;
+
+  document.querySelectorAll('[data-download="launcher"]').forEach((link) => {
+    if (launcherUrl) {
+      link.href = launcherUrl;
+      link.hidden = false;
+    }
+  });
+  const launcherStatus = document.querySelector('[data-download-status="launcher"]');
+  if (launcherStatus) launcherStatus.hidden = Boolean(launcherUrl);
 })();
