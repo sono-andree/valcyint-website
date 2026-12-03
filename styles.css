@@ -512,3 +512,20 @@ html:has(.image-dialog[open]) { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+/* VALCY Games wordmarks */
+.brand-wordmark, .studio-wordmark, .news-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  gap: .3em;
+  font-family: "Barlow Condensed", Impact, sans-serif;
+  font-weight: 900;
+  letter-spacing: -.025em;
+  line-height: 1;
+  text-transform: uppercase;
+  color: #fff;
+}
+.brand-wordmark { font-size: clamp(24px, 2.7vw, 34px); }
+.brand-wordmark span, .studio-wordmark span { color: var(--accent, #f04832); }
+.studio-wordmark { font-size: clamp(45px, 7vw, 110px); flex-wrap: wrap; justify-content: center; padding: 18px; }
+.news-wordmark { font-size: clamp(19px, 2.4vw, 32px); }
