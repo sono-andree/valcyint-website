@@ -785,3 +785,27 @@ html:has(.image-dialog[open]) { overflow: hidden; }
   .brand img.brand-logo-img { width: 48px; height: 48px; }
   .studio-art img.studio-logo-img { width: min(52%, 240px); }
 }
+
+/* Official VALCY Games mountain cover (landscape artwork). */
+.studio-art {
+  background: #101113;
+}
+.studio-art img.studio-cover-img {
+  display:block;
+  width:100%;
+  height:100%;
+  max-height:none;
+  object-fit:cover;
+  object-position:center;
+}
+.news-studio { background:#101113; }
+.news-studio img.news-cover-img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+}
+@media (max-width:800px) {
+  .studio-art img.studio-cover-img { width:100%;height:100%;object-fit:cover; }
+}
