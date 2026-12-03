@@ -1,29 +1,21 @@
-# VALCY Interactive — sito ufficiale
+# VALCY Interactive
 
-Sito statico HTML/CSS/JavaScript, pubblicato da GitHub su Vercel.
-
-## Grafica aggiornata
-
-- `assets/stryke-official.webp`: key art promozionale STRYKE Alpha V1, stile semi-realistico con **Y rossa**. È una grafica promozionale, **non uno screenshot di Unreal Engine**.
-- `assets/launcher-logo.svg`: logo esatto importato dal repository `VALCY-Launcher/src/assets/launcher-logo.svg`.
-- `assets/valcy-wordmark.png` e `assets/valcy-symbol.png`: ritagli ottimizzati con trasparenza dal logo VALCY Interactive fornito tra gli asset di progetto.
-- Rimosso l'artwork vettoriale provvisorio STRYKE da tutte le sezioni, inclusi hero, scheda gioco, news, miniature e preview del launcher.
-- Rimosse le enormi scritte STRYKE sovrapposte alle immagini: il titolo STRYKE è già incorporato nell'artwork ed è mantenuto come titolo accessibile per gli screen reader.
+Sito ufficiale di VALCY Interactive, realizzato con HTML, CSS e JavaScript. La home raccoglie STRYKE, le mappe del gioco, le novità e il VALCY Launcher.
 
 ## Sviluppo locale
 
-```powershell
-npx --yes serve .
-```
+Avvia un server statico dalla radice del repository, ad esempio:
 
-## Vercel
+    npx --yes serve .
 
-Importa `sono-andree/valcyint-website`. Framework **Other**, Root Directory `./`, build command vuoto. Le push su `main` avviano il deploy quando il progetto è collegato a Git.
+## Immagini
 
-## Download launcher
+- Copertina di STRYKE basata su una scena di Darsena Nord renderizzata in Unreal Engine, con logo e posa ritoccati.
+- Le quattro immagini della galleria sono render delle mappe del progetto.
+- I loghi di VALCY Interactive e del launcher provengono dagli asset dello studio.
 
-Il pulsante di download esistente legge `window.VALCY_CONFIG.launcherDownloadUrl` da `config.js`. Questa modifica grafica **non altera** il sistema di download. Pubblica un URL HTTPS reale del setup per attivarlo.
+## Download e pubblicazione
 
-## Nota
+I link HTTPS di STRYKE e VALCY Launcher per Windows si configurano in config.js. Il sito è statico e non richiede un passaggio di build.
 
-Le immagini promozionali AI non devono essere presentate come screenshot autentici del gioco. Utilizza screenshot esportati da Unreal per materiale gameplay.
+Il repository sono-andree/valcyint-website si può pubblicare su Vercel con il preset Other, la directory radice del repository e il comando di build vuoto. Quando il progetto è collegato a GitHub, le push su main avviano il deploy.
