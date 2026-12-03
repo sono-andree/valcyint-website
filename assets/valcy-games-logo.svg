@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180" role="img" aria-labelledby="logo-title">
-<title id="logo-title">VALCY GAMES</title>
-<g font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="145">
-<text x="8" y="139" fill="#ffffff" textLength="480" lengthAdjust="spacingAndGlyphs">VALCY</text>
-<text x="515" y="139" fill="#e52b36" textLength="475" lengthAdjust="spacingAndGlyphs">GAMES</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520" role="img" aria-labelledby="name">
+<title id="name">VALCY Games VG logo</title>
+<defs><linearGradient id="red" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f42b35"/><stop offset="1" stop-color="#a50717"/></linearGradient><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#242427"/><stop offset="1" stop-color="#101012"/></linearGradient></defs>
+<rect x="14" y="14" width="492" height="492" rx="88" fill="url(#red)"/>
+<rect x="28" y="28" width="464" height="464" rx="76" fill="url(#bg)"/>
+<path d="M75 132h72l84 182 83-182h74L263 388h-68Z" fill="#ffffff"/>
+<path d="M376 160H292l-24 47h89l-28 48h-80l-23 45h78l-23 43h-77l-26 45h119l82-150h-90l18-34h79Z" fill="#ffffff" stroke="#18181a" stroke-width="6" stroke-linejoin="round"/>
+<path d="m385 310 18 42 46 3-36 29 11 45-39-25-40 25 12-45-36-29 46-3Z" fill="#e52b36" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
 </svg>
