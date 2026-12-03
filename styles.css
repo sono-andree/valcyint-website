@@ -762,3 +762,26 @@ html:has(.image-dialog[open]) { overflow: hidden; }
   .brand img.brand-logo-img { width:146px; }
   .studio-art img.studio-logo-img { width:83%; }
 }
+
+/* Square VG icon: maintain its true 1:1 aspect ratio. */
+.brand img.brand-logo-img {
+  width: 58px;
+  height: 58px;
+  max-width: none;
+  object-fit: contain;
+}
+.studio-art img.studio-logo-img {
+  width: clamp(150px, 30vw, 310px);
+  height: auto;
+  max-height: 78%;
+  object-fit: contain;
+}
+.news-media img.news-logo-img {
+  width: clamp(90px, 16vw, 155px);
+  height: auto;
+  object-fit: contain;
+}
+@media (max-width: 600px) {
+  .brand img.brand-logo-img { width: 48px; height: 48px; }
+  .studio-art img.studio-logo-img { width: min(52%, 240px); }
+}
