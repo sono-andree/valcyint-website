@@ -1,6 +1,6 @@
-# VALCY Interactive
+# VALCY Games
 
-Sito ufficiale di VALCY Interactive, realizzato con HTML, CSS e JavaScript. La home raccoglie STRYKE, le mappe del gioco, le novità e il VALCY Launcher.
+Sito ufficiale di VALCY Games, realizzato con HTML, CSS e JavaScript. La home raccoglie STRYKE, le mappe del gioco, le novità e il VALCY Launcher.
 
 ## Sviluppo locale
 
@@ -12,7 +12,7 @@ Avvia un server statico dalla radice del repository, ad esempio:
 
 - Copertina di STRYKE basata su una scena di Darsena Nord renderizzata in Unreal Engine, con logo e posa ritoccati.
 - Le quattro immagini della galleria sono render delle mappe del progetto.
-- I loghi di VALCY Interactive e del launcher provengono dagli asset dello studio.
+- I loghi di VALCY Games e del launcher provengono dagli asset dello studio.
 
 ## Download e pubblicazione
 
