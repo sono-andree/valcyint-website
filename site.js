@@ -1,54 +1,102 @@
-/* VALCY Interactive — site V3. No tracking, no runtime dependencies. */
+/* VALCY Interactive V4 — original vanilla JS, no tracking. */
 (() => {
   'use strict';
-  const $ = (selector) => document.querySelector(selector);
-  const links = $('#primary-navigation');
-  const menuButton = $('.menu-toggle');
-
-  function closeMenu() {
-    if (!links || !menuButton) return;
-    links.classList.remove('open');
-    menuButton.setAttribute('aria-expanded', 'false');
-    menuButton.setAttribute('aria-label', 'Apri il menu');
-  }
-  if (menuButton && links) {
-    menuButton.addEventListener('click', () => {
-      const open = !links.classList.contains('open');
-      links.classList.toggle('open', open);
-      menuButton.setAttribute('aria-expanded', String(open));
-      menuButton.setAttribute('aria-label', open ? 'Chiudi il menu' : 'Apri il menu');
-    });
-    links.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeMenu));
-    document.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape') closeMenu();
-    });
-  }
+  const $ = (s) => document.querySelector(s);
+  const $$ = (s) => [...document.querySelectorAll(s)];
 
   const year = $('#year');
   if (year) year.textContent = String(new Date().getFullYear());
 
-  const revealItems = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const observer = new IntersectionObserver((entries, obs) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          obs.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
-    revealItems.forEach((element) => observer.observe(element));
-  } else {
-    revealItems.forEach((element) => element.classList.add('visible'));
+  // Responsive navigation.
+  const menuButton = $('.menu-button');
+  const menu = $('#mainNav');
+  function closeMenu() {
+    menu?.classList.remove('open');
+    menuButton?.setAttribute('aria-expanded', 'false');
+    menuButton?.setAttribute('aria-label', 'Apri il menu');
   }
+  menuButton?.addEventListener('click', () => {
+    const open = !menu?.classList.contains('open');
+    menu?.classList.toggle('open', open);
+    menuButton.setAttribute('aria-expanded', String(open));
+    menuButton.setAttribute('aria-label', open ? 'Chiudi il menu' : 'Apri il menu');
+  });
+  menu?.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') closeMenu();
+  });
 
-  const scrollLine = $('.scroll-line');
+  // Featured carousel. Pause while interacted with and on hidden browser tabs.
+  const slides = $$('.feature-slide');
+  const tabs = $$('.slide-tab');
+  const count = $('#currentSlide');
+  const previous = $('#prevSlide');
+  const next = $('#nextSlide');
+  const featured = $('.featured');
+  const prefersReducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let activeIndex = 0;
+  let intervalId = null;
+  let paused = false;
+
+  function setSlide(index) {
+    if (!slides.length) return;
+    activeIndex = ((index % slides.length) + slides.length) % slides.length;
+    slides.forEach((slide, i) => {
+      const current = i === activeIndex;
+      slide.classList.toggle('is-active', current);
+      slide.setAttribute('aria-hidden', String(!current));
+      slide.querySelectorAll('a,button,input').forEach((element) => {
+        if (current) element.removeAttribute('tabindex');
+        else element.setAttribute('tabindex', '-1');
+      });
+    });
+    tabs.forEach((tab, i) => {
+      const current = i === activeIndex;
+      tab.classList.toggle('is-current', current);
+      tab.setAttribute('aria-pressed', String(current));
+      // Re-trigger progress line after manual navigation.
+      if (current) {
+        const bar = tab.querySelector('.tab-progress');
+        if (bar) { bar.style.animation = 'none'; void bar.offsetWidth; bar.style.animation = ''; }
+      }
+    });
+    if (count) count.textContent = String(activeIndex + 1).padStart(2, '0');
+  }
+  function stopRotation() {
+    if (intervalId !== null) clearInterval(intervalId);
+    intervalId = null;
+  }
+  function startRotation() {
+    stopRotation();
+    if (prefersReducedMotion || paused || document.hidden || !slides.length) return;
+    intervalId = window.setInterval(() => setSlide(activeIndex + 1), 9000);
+  }
+  function select(index) {
+    setSlide(index);
+    startRotation();
+  }
+  tabs.forEach((tab) => tab.addEventListener('click', () => {
+    select(Number(tab.dataset.targetSlide));
+  }));
+  previous?.addEventListener('click', () => select(activeIndex - 1));
+  next?.addEventListener('click', () => select(activeIndex + 1));
+  featured?.addEventListener('mouseenter', () => { paused = true; stopRotation(); });
+  featured?.addEventListener('mouseleave', () => { paused = false; startRotation(); });
+  featured?.addEventListener('focusin', () => { paused = true; stopRotation(); });
+  featured?.addEventListener('focusout', (event) => {
+    if (!featured.contains(event.relatedTarget)) { paused = false; startRotation(); }
+  });
+  document.addEventListener('visibilitychange', startRotation);
+  setSlide(0);
+  startRotation();
+
+  // Top reading progress, passive and throttled.
+  const progressBar = $('.scroll-fill');
   let scheduled = false;
   function paintProgress() {
-    if (!scrollLine) return;
-    const maximum = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-    const progress = Math.min(1, Math.max(0, window.scrollY / maximum));
-    scrollLine.style.width = (progress * 100).toFixed(2) + '%';
+    if (!progressBar) return;
+    const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    progressBar.style.width = (100 * Math.max(0, Math.min(1, window.scrollY / max))).toFixed(2) + '%';
     scheduled = false;
   }
   window.addEventListener('scroll', () => {
@@ -59,22 +107,20 @@
   }, { passive: true });
   paintProgress();
 
-  // Set a real HTTPS setup URL in config.js to activate the link.
+  // Do not display a working download until an actual HTTPS installer URL is configured.
   const downloadButton = $('#downloadLauncher');
   const downloadStatus = $('#downloadStatus');
-  const value = window.VALCY_CONFIG && window.VALCY_CONFIG.launcherDownloadUrl;
-  if (downloadButton && typeof value === 'string') {
+  const rawUrl = window.VALCY_CONFIG?.launcherDownloadUrl;
+  if (downloadButton && typeof rawUrl === 'string' && rawUrl.trim()) {
     try {
-      const url = new URL(value);
+      const url = new URL(rawUrl);
       if (url.protocol === 'https:') {
-        downloadButton.setAttribute('href', url.toString());
+        downloadButton.href = url.toString();
+        downloadButton.classList.remove('is-disabled');
         downloadButton.setAttribute('aria-disabled', 'false');
         downloadButton.removeAttribute('tabindex');
-        downloadButton.classList.remove('is-disabled');
-        if (downloadStatus) downloadStatus.textContent = 'DOWNLOAD WINDOWS DISPONIBILE';
+        if (downloadStatus) downloadStatus.textContent = 'DISPONIBILE PER WINDOWS';
       }
-    } catch {
-      // Ignore missing, incomplete or invalid URLs and keep the link disabled.
-    }
+    } catch { /* Leave unavailable on bad URL. */ }
   }
 })();
