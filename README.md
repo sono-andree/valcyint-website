@@ -4,9 +4,9 @@ Sito statico HTML/CSS/JavaScript, pubblicato da GitHub su Vercel.
 
 ## Grafica aggiornata
 
-- `assets/stryke-official.png`: key art promozionale STRYKE Alpha V1, stile semi-realistico con **Y rossa**. È una grafica promozionale, **non uno screenshot di Unreal Engine**.
+- `assets/stryke-official.webp`: key art promozionale STRYKE Alpha V1, stile semi-realistico con **Y rossa**. È una grafica promozionale, **non uno screenshot di Unreal Engine**.
 - `assets/launcher-logo.svg`: logo esatto importato dal repository `VALCY-Launcher/src/assets/launcher-logo.svg`.
-- `assets/valcy-logo.svg`: simbolo VALCY Interactive su sfondo trasparente.
+- `assets/valcy-wordmark.png` e `assets/valcy-symbol.png`: ritagli ottimizzati con trasparenza dal logo VALCY Interactive fornito tra gli asset di progetto.
 - Rimosso l'artwork vettoriale provvisorio STRYKE da tutte le sezioni, inclusi hero, scheda gioco, news, miniature e preview del launcher.
 - Rimosse le enormi scritte STRYKE sovrapposte alle immagini: il titolo STRYKE è già incorporato nell'artwork ed è mantenuto come titolo accessibile per gli screen reader.
 
