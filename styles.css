@@ -67,8 +67,10 @@ section[id], [id="stryke-details"] { scroll-margin-top: 18px; }
   width: fit-content;
   max-width: 100%;
   align-items: center;
+  gap: 9px;
 }
-.brand img { width: clamp(128px, 14vw, 180px); }
+.brand-mark { width: 42px; }
+.brand-name { width: clamp(118px, 12vw, 162px); }
 .main-nav, .footer-layout nav {
   display: flex;
   align-items: center;
@@ -196,7 +198,7 @@ section[id], [id="stryke-details"] { scroll-margin-top: 18px; }
   font-weight: 600;
 }
 .key-art figcaption span { display: block; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }
-.launcher-art, .studio-art {
+.launcher-art {
   display: grid;
   place-items: center;
   background:
@@ -206,11 +208,18 @@ section[id], [id="stryke-details"] { scroll-margin-top: 18px; }
 }
 .launcher-art img { width: clamp(124px, 21vw, 318px); filter: drop-shadow(0 26px 52px #0e0a09b0); }
 .studio-art {
-  background:
-    repeating-linear-gradient(135deg, transparent 0 20px, #ffffff08 21px, transparent 22px 42px),
-    radial-gradient(ellipse at 62% 40%, #4d5157, #18191b 72%);
+  display: grid;
+  place-items: center;
 }
-.studio-art img { width: min(54%, 530px); }
+.studio-art, .news-media.news-studio {
+  background: #101113 url("assets/valcy-mountain-background.jpg") center / cover no-repeat;
+}
+.studio-art img {
+  position: relative;
+  z-index: 1;
+  width: min(52%, 355px);
+  filter: drop-shadow(0 9px 24px #080708a0);
+}
 
 .feature-tabs {
   display: grid;
@@ -357,10 +366,7 @@ section[id], [id="stryke-details"] { scroll-margin-top: 18px; }
   background: radial-gradient(ellipse at 50% 40%, #593b32, #222325 72%);
 }
 .news-launcher img { width: clamp(62px, 8vw, 118px); }
-.news-studio {
-  background: repeating-linear-gradient(135deg, #303135 0 22px, #35363a 23px, #303135 25px 47px);
-}
-.news-studio img { width: min(58%, 210px); }
+.news-studio img { width: min(50%, 155px); }
 .news-copy { padding: clamp(18px, 2.3vw, 27px); }
 .news-copy h3 { margin: 8px 0; font-size: clamp(1.18rem, 1.9vw, 1.52rem); }
 .news-copy > p:last-child { color: var(--muted); }
@@ -415,6 +421,7 @@ section[id], [id="stryke-details"] { scroll-margin-top: 18px; }
   background: linear-gradient(120deg, #1d1b1a, var(--surface) 68%);
 }
 .studio-home-copy > p:not(.eyebrow) { margin: 11px 0 15px; color: var(--muted); max-width: 55ch; }
+.studio-home-copy h2 img { width: min(100%, 365px); margin-block: 10px 16px; }
 .studio-home-copy .text-link { display: inline-block; }
 .studio-home-projects {
   margin: 0;
@@ -444,7 +451,7 @@ section[id], [id="stryke-details"] { scroll-margin-top: 18px; }
 }
 .studio-hero-copy h1 {
   margin: 15px 0 20px;
-  font-size: clamp(4.5rem, 9.6vw, 9rem);
+  font-size: clamp(4.5rem, 8vw, 7.5rem);
   line-height: .83;
   letter-spacing: -.025em;
   text-transform: uppercase;
@@ -458,7 +465,7 @@ section[id], [id="stryke-details"] { scroll-margin-top: 18px; }
 .studio-hero-mark {
   display: grid;
   place-items: center;
-  aspect-ratio: 1;
+  aspect-ratio: 5 / 4;
   border: 1px solid var(--line);
   border-radius: 12px;
   background:
@@ -466,7 +473,7 @@ section[id], [id="stryke-details"] { scroll-margin-top: 18px; }
     repeating-linear-gradient(0deg, transparent 0 39px, #ffffff08 40px),
     radial-gradient(ellipse, #3e312e, #1c1c1e);
 }
-.studio-hero-mark img { width: min(60%, 275px); filter: drop-shadow(0 13px 23px #07050680); }
+.studio-hero-mark img { width: min(82%, 350px); filter: drop-shadow(0 13px 23px #07050680); }
 .studio-jump {
   display: flex;
   align-items: center;
@@ -637,6 +644,9 @@ html:has(.image-dialog[open]) { overflow: hidden; }
 @media (max-width: 800px) {
   html { scroll-padding-top: 76px; }
   .header-layout { display: flex; flex-wrap: wrap; gap: 12px 16px; min-height: 64px; }
+  .brand { gap: 7px; }
+  .brand-mark { width: 36px; }
+  .brand-name { width: 108px; }
   .header-download { margin-left: auto; min-height: 38px; padding: 8px 11px; }
   .menu-button:not([hidden]) {
     order: 2;
@@ -668,6 +678,7 @@ html:has(.image-dialog[open]) { overflow: hidden; }
   .feature-description { max-width: 560px; margin-bottom: 16px; }
   .feature-media { position: relative; inset: auto; aspect-ratio: 16 / 9; }
   .feature-media::after { background: linear-gradient(0deg, #12131680, transparent 25%); }
+  .studio-art img { width: min(56%, 235px); }
   .key-art img { object-position: center; }
   .key-art figcaption { right: 9px; bottom: 9px; padding: 5px 8px; }
   .feature-tabs { gap: 7px; }
@@ -685,13 +696,14 @@ html:has(.image-dialog[open]) { overflow: hidden; }
   .launcher-panel, .studio-layout, .studio-hero, .studio-overview,
   .studio-development-grid, .studio-questions-grid, .studio-resource-grid { grid-template-columns: 1fr; }
   .studio-home-projects { border-inline-start: 0; border-top: 1px solid var(--line); padding: 4px 0 0; }
-  .studio-hero-mark { display: none; }
+  .studio-hero-mark { grid-row: 1; width: min(100%, 330px); justify-self: center; }
   .studio-hero-copy h1 { font-size: clamp(3.2rem, 11vw, 6.3rem); }
 }
 
 @media (max-width: 520px) {
   .main-nav { flex-wrap: wrap; gap: 0 16px; }
   .header-layout { gap: 8px; }
+  .header-layout .brand-name { width: clamp(90px, 26vw, 108px); }
   .header-download { font-size: .8125rem; padding-inline: 8px; }
   .feature-tabs button { min-height: 52px; }
   .feature-tabs button img { display: none; }
@@ -718,94 +730,4 @@ html:has(.image-dialog[open]) { overflow: hidden; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
-}
-
-/* VALCY Games wordmarks */
-.brand-wordmark, .studio-wordmark, .news-wordmark {
-  display: inline-flex;
-  align-items: baseline;
-  gap: .3em;
-  font-family: "Barlow Condensed", Impact, sans-serif;
-  font-weight: 900;
-  letter-spacing: -.025em;
-  line-height: 1;
-  text-transform: uppercase;
-  color: #fff;
-}
-.brand-wordmark { font-size: clamp(24px, 2.7vw, 34px); }
-.brand-wordmark span, .studio-wordmark span { color: var(--accent, #f04832); }
-.studio-wordmark { font-size: clamp(45px, 7vw, 110px); flex-wrap: wrap; justify-content: center; padding: 18px; }
-.news-wordmark { font-size: clamp(19px, 2.4vw, 32px); }
-
-/* VALCY Games logo image sizing across screen sizes */
-.brand img.brand-logo-img {
-  display:block;
-  width:clamp(142px, 16vw, 198px);
-  height:auto;
-  max-width:100%;
-  object-fit:contain;
-}
-.studio-art img.studio-logo-img {
-  display:block;
-  width:min(80%, 700px);
-  height:auto;
-  max-height:72%;
-  object-fit:contain;
-}
-.news-media img.news-logo-img {
-  display:block;
-  width:min(76%, 310px);
-  height:auto;
-  object-fit:contain;
-}
-@media (max-width: 600px) {
-  .brand img.brand-logo-img { width:146px; }
-  .studio-art img.studio-logo-img { width:83%; }
-}
-
-/* Square VG icon: maintain its true 1:1 aspect ratio. */
-.brand img.brand-logo-img {
-  width: 58px;
-  height: 58px;
-  max-width: none;
-  object-fit: contain;
-}
-.studio-art img.studio-logo-img {
-  width: clamp(150px, 30vw, 310px);
-  height: auto;
-  max-height: 78%;
-  object-fit: contain;
-}
-.news-media img.news-logo-img {
-  width: clamp(90px, 16vw, 155px);
-  height: auto;
-  object-fit: contain;
-}
-@media (max-width: 600px) {
-  .brand img.brand-logo-img { width: 48px; height: 48px; }
-  .studio-art img.studio-logo-img { width: min(52%, 240px); }
-}
-
-/* Official VALCY Games mountain cover (landscape artwork). */
-.studio-art {
-  background: #101113;
-}
-.studio-art img.studio-cover-img {
-  display:block;
-  width:100%;
-  height:100%;
-  max-height:none;
-  object-fit:cover;
-  object-position:center;
-}
-.news-studio { background:#101113; }
-.news-studio img.news-cover-img {
-  display:block;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  object-position:center;
-}
-@media (max-width:800px) {
-  .studio-art img.studio-cover-img { width:100%;height:100%;object-fit:cover; }
 }
