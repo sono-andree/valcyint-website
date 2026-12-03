@@ -75,7 +75,7 @@
 
   const dialog = document.querySelector('#mapDialog');
   let activeImageLink;
-  if (typeof dialog.showModal === 'function') {
+  if (dialog && typeof dialog.showModal === 'function') {
     const dialogImage = dialog.querySelector('img');
     const caption = dialog.querySelector('figcaption');
 

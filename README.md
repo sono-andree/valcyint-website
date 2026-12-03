@@ -1,6 +1,6 @@
 # VALCY Games
 
-Sito ufficiale di VALCY Games, realizzato con HTML, CSS e JavaScript. La home raccoglie STRYKE, le mappe del gioco, le novità e il VALCY Launcher.
+Sito ufficiale di VALCY Games, realizzato con HTML, CSS e JavaScript. La home raccoglie STRYKE, le mappe del gioco, le novità e il VALCY Launcher. La pagina studio.html presenta lo studio, i progetti pubblicati e le risorse per i giocatori.
 
 ## Sviluppo locale
 

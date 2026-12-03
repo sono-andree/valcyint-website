@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101112">
+  <meta name="description" content="Conosci VALCY Games, studio indipendente italiano di videogiochi per PC. Scopri STRYKE, VALCY Launcher e come seguiamo i nostri progetti.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lo studio | VALCY Games">
+  <meta property="og:description" content="I progetti, lo sviluppo e i download di VALCY Games.">
+  <meta property="og:image" content="https://valcyint-website.vercel.app/assets/stryke-darsena-cover.jpg">
+  <title>Lo studio | VALCY Games</title>
+  <link rel="icon" href="assets/valcy-games-icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="config.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#content">Vai al contenuto</a>
+
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="./" aria-label="VALCY Games, home">
+        <span class="brand-wordmark">VALCY<span>GAMES</span></span>
+      </a>
+      <nav id="mainNav" class="main-nav" aria-label="Navigazione principale">
+        <a href="./#giochi">Giochi</a>
+        <a href="./#novita">Novità</a>
+        <a href="./#launcher">Launcher</a>
+        <a href="studio.html" aria-current="page">Lo studio</a>
+      </nav>
+      <a class="button button-outline header-download" href="./#launcher">VALCY Launcher</a>
+      <button class="menu-button" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="Apri il menu" hidden>
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="studio-main" id="content">
+    <section class="shell studio-hero" aria-labelledby="studio-hero-title">
+      <div class="studio-hero-copy">
+        <p class="eyebrow">Studio indipendente italiano</p>
+        <h1 id="studio-hero-title">VALCY<br>Games</h1>
+        <p>Sviluppiamo videogiochi per PC e gli strumenti con cui arrivano ai giocatori. Qui puoi conoscere lo studio, il suo primo gioco e il VALCY Launcher.</p>
+        <a class="button button-primary" href="#progetti">Esplora i progetti</a>
+      </div>
+      <div class="studio-hero-mark" aria-hidden="true">
+        <img src="assets/valcy-games-icon.svg" alt="" width="128" height="128">
+      </div>
+    </section>
+
+    <nav class="shell studio-jump" aria-label="Indice della pagina dello studio">
+      <span>Su questa pagina</span>
+      <a href="#profilo">Profilo</a>
+      <a href="#progetti">Progetti</a>
+      <a href="#sviluppo">Sviluppo</a>
+      <a href="#risorse">Risorse</a>
+      <a href="#domande">Domande frequenti</a>
+    </nav>
+
+    <section class="shell section studio-overview" id="profilo" aria-labelledby="studio-profile-title">
+      <div>
+        <h2 id="studio-profile-title">Cosa fa VALCY</h2>
+        <p>VALCY Games sviluppa videogiochi per PC Windows. Il lavoro dello studio comprende le ambientazioni, le modalità e l’interfaccia di gioco, oltre alla preparazione delle versioni da distribuire.</p>
+        <p><strong>STRYKE</strong> è il primo titolo dello studio. <strong>VALCY Launcher</strong> è l’applicazione che permette di installarlo e avviarlo dalla libreria VALCY.</p>
+      </div>
+      <dl class="studio-facts">
+        <div><dt>Studio</dt><dd>Indipendente, italiano</dd></div>
+        <div><dt>Piattaforma</dt><dd>PC Windows</dd></div>
+        <div><dt>Motore di STRYKE</dt><dd>Unreal Engine</dd></div>
+        <div><dt>Versione pubblicata</dt><dd>STRYKE Alpha 0.1.0</dd></div>
+      </dl>
+    </section>
+
+    <section class="section studio-projects" id="progetti" aria-labelledby="studio-projects-title">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="studio-projects-title">I progetti pubblicati</h2>
+        </div>
+        <div class="studio-project-grid">
+          <article class="studio-project">
+            <img class="studio-project-art" src="assets/stryke-darsena-cover.jpg" alt="Copertina di STRYKE ambientata a Darsena Nord" width="1672" height="941" loading="lazy">
+            <div class="studio-project-body">
+              <p class="eyebrow">Gioco · Windows · Alpha</p>
+              <h3>STRYKE</h3>
+              <p>Sparatutto in prima persona con obiettivi di squadra e partite tutti contro tutti. Le modalità portano i giocatori in ambientazioni come Darsena Nord, Cava Rossa, Scalo 17 e Centrale Levante.</p>
+              <ul class="studio-modes" aria-label="Modalità di STRYKE">
+                <li>Conquest</li>
+                <li>Rush</li>
+                <li>Capture the Flag</li>
+                <li>Team Deathmatch</li>
+                <li>Free for All</li>
+                <li>Kill Confirmed</li>
+                <li>Search and Destroy</li>
+              </ul>
+              <a class="text-link" href="./#giochi">Esplora le mappe di STRYKE</a>
+            </div>
+          </article>
+          <article class="studio-project">
+            <div class="studio-project-art studio-launcher-art">
+              <img src="assets/launcher-logo.svg" alt="" width="120" height="120" loading="lazy">
+            </div>
+            <div class="studio-project-body">
+              <p class="eyebrow">Applicazione · Windows</p>
+              <h3>VALCY Launcher</h3>
+              <p>Il launcher raccoglie la libreria VALCY in un’applicazione per Windows. Da Libreria puoi installare STRYKE, gestire gli aggiornamenti disponibili e avviare il gioco.</p>
+              <p>La sezione Download mostra lo stato del trasferimento durante l’installazione.</p>
+              <a class="text-link" href="./#launcher">Vai al launcher</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section studio-development" id="sviluppo" aria-labelledby="studio-development-title">
+      <div class="section-heading">
+        <h2 id="studio-development-title">Dallo sviluppo alla pubblicazione</h2>
+      </div>
+      <div class="studio-development-grid">
+        <figure>
+          <img src="assets/map-scalo-17.jpg" alt="Binari, vagoni merci e container di Scalo 17" width="1280" height="720" loading="lazy">
+          <figcaption>Scalo 17 · Inquadratura esportata da Unreal Engine</figcaption>
+        </figure>
+        <div class="studio-development-notes">
+          <article>
+            <h3>Mappe e materiali</h3>
+            <p>In Unreal Engine costruiamo gli spazi delle partite e curiamo materiali, illuminazione e punti di partenza. La galleria del sito mostra quattro ambientazioni del progetto.</p>
+          </article>
+          <article>
+            <h3>Modalità e interfaccia</h3>
+            <p>Le regole cambiano secondo la modalità. Menu, impostazioni e indicatori a schermo aiutano a scegliere la partita e a seguire ciò che accade durante il gioco.</p>
+          </article>
+          <article>
+            <h3>Versioni per Windows</h3>
+            <p>Quando una build è pronta, viene preparata per la distribuzione. Il launcher usa le informazioni della versione pubblicata per scaricare e installare il gioco.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section studio-resources" id="risorse" aria-labelledby="studio-resources-title">
+      <div class="section-heading"><h2 id="studio-resources-title">Download e risorse</h2></div>
+      <div class="studio-resource-grid">
+        <article class="studio-resource studio-resource-primary">
+          <h3>Installa STRYKE</h3>
+          <p>Scarica VALCY Launcher per Windows. Apri la Libreria, seleziona STRYKE e scegli <strong>Installa</strong>. Al termine, usa <strong>Gioca</strong>.</p>
+          <a class="button button-primary" data-download="launcher" hidden>Scarica VALCY Launcher</a>
+          <a class="text-link" href="./#launcher">Informazioni sul launcher</a>
+        </article>
+        <article class="studio-resource">
+          <h3>Segui le novità</h3>
+          <p>La sezione Novità raccoglie le informazioni pubblicate su STRYKE, il launcher e lo studio.</p>
+          <a class="text-link" href="./#novita">Leggi le novità</a>
+        </article>
+        <article class="studio-resource">
+          <h3>Il sito su GitHub</h3>
+          <p>Nel repository pubblico puoi consultare i sorgenti del sito e la cronologia dei suoi aggiornamenti.</p>
+          <a class="text-link" href="https://github.com/sono-andree/valcyint-website">Apri il repository</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section studio-questions" id="domande" aria-labelledby="studio-questions-title">
+      <div class="shell studio-questions-grid">
+        <h2 id="studio-questions-title">Domande frequenti</h2>
+        <div class="studio-faq">
+          <details>
+            <summary>Che cosa significa Alpha?</summary>
+            <p>È una fase iniziale dello sviluppo. La versione di STRYKE distribuita oggi è la 0.1.0 Alpha.</p>
+          </details>
+          <details>
+            <summary>Su quale piattaforma posso giocare?</summary>
+            <p>STRYKE e VALCY Launcher sono disponibili per PC Windows.</p>
+          </details>
+          <details>
+            <summary>Dove vedo le mappe del gioco?</summary>
+            <p>Nella <a href="./#giochi">galleria di STRYKE</a> puoi scegliere una mappa e aprire l’immagine a schermo intero.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <a class="brand" href="./" aria-label="VALCY Games, home">
+        <span class="brand-wordmark">VALCY<span>GAMES</span></span>
+      </a>
+      <nav aria-label="Collegamenti a piè di pagina">
+        <a href="./#giochi">Giochi</a>
+        <a href="./#novita">Novità</a>
+        <a href="./#launcher">Launcher</a>
+        <a href="#top">Torna in alto</a>
+      </nav>
+      <p>© <span id="year">2026</span> VALCY Games</p>
+    </div>
+  </footer>
+</body>
+</html>

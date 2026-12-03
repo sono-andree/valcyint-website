@@ -23,14 +23,14 @@
 
   <header class="site-header">
     <div class="shell header-layout">
-      <a class="brand" href="#top">
+      <a class="brand" href="#top" aria-label="VALCY Games, home">
         <span class="brand-wordmark">VALCY<span>GAMES</span></span>
       </a>
       <nav id="mainNav" class="main-nav" aria-label="Navigazione principale">
         <a href="#giochi">Giochi</a>
         <a href="#novita">Novità</a>
         <a href="#launcher">Launcher</a>
-        <a href="#studio">Lo studio</a>
+        <a href="studio.html">Lo studio</a>
       </nav>
       <a class="button button-outline header-download" href="#launcher">VALCY Launcher</a>
       <button class="menu-button" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="Apri il menu" hidden>
@@ -78,7 +78,7 @@
             <p class="eyebrow">Studio indipendente</p>
             <h2>VALCY<br>Games</h2>
             <p class="feature-description">Sviluppiamo giochi per PC. STRYKE è il nostro primo titolo.</p>
-            <div class="actions"><a class="button button-primary" href="#studio">Conosci lo studio</a></div>
+            <div class="actions"><a class="button button-primary" href="studio.html">Conosci lo studio</a></div>
           </div>
           <div class="feature-media studio-art" aria-hidden="true">
             <span class="studio-wordmark">VALCY<span>GAMES</span></span>
@@ -99,6 +99,21 @@
           <img src="assets/valcy-games-icon.svg" alt="" width="62" height="39">
           <span><strong>Lo studio</strong><small>VALCY Games</small></span>
         </button>
+      </div>
+    </section>
+
+    <section class="studio-section" id="studio" aria-labelledby="studioTitle">
+      <div class="shell studio-layout">
+        <div class="studio-home-copy">
+          <p class="eyebrow">Studio indipendente italiano</p>
+          <h2 id="studioTitle">VALCY Games</h2>
+          <p>Sviluppiamo giochi per PC e curiamo gli strumenti con cui arrivano ai giocatori. Scopri chi siamo e come portiamo STRYKE dalle mappe di Unreal Engine alla libreria del launcher.</p>
+          <a class="text-link" href="studio.html">Scopri lo studio</a>
+        </div>
+        <dl class="studio-home-projects">
+          <div><dt>STRYKE</dt><dd>Primo titolo dello studio, in Alpha per Windows</dd></div>
+          <div><dt>VALCY Launcher</dt><dd>Libreria, installazione e aggiornamenti</dd></div>
+        </dl>
       </div>
     </section>
 
@@ -197,7 +212,7 @@
             </a>
           </article>
           <article class="news-card">
-            <a href="#studio">
+            <a href="studio.html">
               <div class="news-media news-studio"><span class="news-wordmark">VALCY GAMES</span></div>
               <div class="news-copy">
                 <p class="eyebrow">Studio</p>
@@ -238,12 +253,6 @@
       </div>
     </section>
 
-    <section class="studio-section" id="studio" aria-labelledby="studioTitle">
-      <div class="shell studio-layout">
-        <div><p class="eyebrow">Lo studio</p><h2 id="studioTitle">VALCY Games</h2></div>
-        <p>Siamo uno studio indipendente italiano. Sviluppiamo giochi per PC e curiamo il loro design, dalle mappe di STRYKE alla libreria del nostro launcher.</p>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
@@ -255,7 +264,7 @@
         <a href="#giochi">Giochi</a>
         <a href="#novita">Novità</a>
         <a href="#launcher">Launcher</a>
-        <a href="#studio">Lo studio</a>
+        <a href="studio.html">Lo studio</a>
       </nav>
       <p>© <span id="year">2026</span> VALCY Games</p>
     </div>
