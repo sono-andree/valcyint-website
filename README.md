@@ -1,57 +1,61 @@
-# VALCY Interactive — Website V3
+# VALCY Interactive — Website V4
 
-Sito ufficiale di **VALCY Interactive**, studio indipendente che sviluppa **STRYKE** e **VALCY Launcher**.
+Sito statico ufficiale del brand **VALCY Interactive** con direzione visiva **game-first**, ispirata ai pattern editoriali di siti gaming come Epic Games Store e Rockstar Games, ma con codice e identità originali.
 
-Questa V3 non è una pagina mockup: è un sito statico responsive con navigazione accessibile e codice utilizzabile per la pubblicazione, senza framework e senza build step.
+## Cosa include
 
-## Struttura
+- Header scuro con VALCY, link diretti e accesso alla sezione launcher.
+- Hero cinematografica a schermo intero con **carousel** STRYKE / Launcher / Studio (autoplay, navigazione manuale, stop su hover/focus e rispetto delle preferenze reduced-motion).
+- Vetrina STRYKE con artwork originale e stato **in sviluppo**.
+- Schede dedicate a progetti, sviluppo e software, senza date/recensioni/funzionalità inventate.
+- Sezione VALCY Launcher con anteprima illustrativa e download configurabile.
+- Sezione studio e footer.
+- Versione responsive da desktop a smartphone.
 
-- index.html — tutte le sezioni: hero, STRYKE, studio, launcher, avanzamento e footer
-- styles.css — design system e layout responsive dark/editoriale
-- site.js — menu mobile, animazioni leggere, barra scroll e configurazione del download
-- config.js — indirizzo dell'installer Windows
-- assets/valcy-mark.svg — logo V originale, vettoriale
-- assets/stryke-mark.svg — icona S originale, vettoriale
-- assets/stryke-art.svg — artwork **concettuale** originale per la vetrina STRYKE
-- vercel.json — impostazioni statiche per Vercel
+## File
 
-## Aprire localmente
+- \`index.html\`: contenuti, semantica, collegamenti
+- \`styles.css\`: tutto il design responsive
+- \`site.js\`: slider, navigazione mobile, progress bar e download
+- \`config.js\`: URL .exe installabile, inizialmente disabilitato
+- \`assets/stryke-art.svg\`: artwork concettuale per STRYKE, **non** screenshot del gameplay
+- \`assets/stryke-mark.svg\`: icona originale STRYKE
+- \`assets/valcy-mark.svg\`: marchio originale VALCY
+- \`vercel.json\`: configurazione base di deployment
 
-Per evitare restrizioni sui file locali, dal progetto:
+## Prova locale senza Python
 
-\`\`\`bash
-python -m http.server 8080
+Hai Node.js? Apri PowerShell nella cartella del repository:
+
+\`\`\`powershell
+npx --yes serve .
 \`\`\`
 
-Apri http://localhost:8080
+Apri l'indirizzo localhost mostrato dal comando.
 
-Oppure puoi importare direttamente il repository in Vercel.
-
-## Pubblicare con Vercel
+## Pubblicazione su Vercel
 
 1. Apri https://vercel.com/new.
-2. Importa \`sono-andree/valcyint-website\` dal GitHub collegato.
-3. Framework Preset: Other. Nessun comando build necessario (sito statico).
-4. Pubblica e poi collega il dominio che possiedi in Settings > Domains.
+2. Importa \`sono-andree/valcyint-website\` dal tuo GitHub (il repo è privato).
+3. Framework Preset **Other**, Root Directory \`./\`, build command vuoto.
+4. Avvia il deploy. Se il sito è già collegato a Vercel, verifica che sia avvenuto il redeploy del ramo \`main\`.
 
-## Attivare il download del launcher
+## Attiva il download
 
-Aggiorna \`config.js\` soltanto quando il file .exe è stato effettivamente pubblicato via HTTPS e testato:
+Pubblica e testa il vero installer VALCY Launcher su un hosting HTTPS, poi imposta in \`config.js\`:
 
 \`\`\`js
 window.VALCY_CONFIG = {
-  launcherDownloadUrl: "https://downloads.TUO-DOMINIO.it/launcher/VALCY-Launcher-Setup.exe"
+  launcherDownloadUrl: 'https://downloads.DOMINIO-REALE.it/launcher/VALCY-Launcher-Setup.exe'
 };
 \`\`\`
 
-Con URL mancante o non HTTPS il pulsante rimane disabilitato. Non inserire URL di esempio come se fossero attivi.
+Non inserire l'URL di esempio senza avere il file: altrimenti il pulsante rimane volutamente inattivo.
 
-## Aggiornare la copertina di STRYKE
+## Asset game
 
-L'immagine corrente \`assets/stryke-art.svg\` è **una grafica concettuale**, non uno screenshot Unreal. Quando hai una vera key art o screenshot approvato, esportalo come \`assets/stryke-cover.webp\` e cambia la proprietà \`background-image\` della classe \`.game-art\` in \`styles.css\`, mantenendo il gradiente di leggibilità. È preferibile utilizzare artwork originale di STRYKE.
+Prima del lancio sostituisci \`assets/stryke-art.svg\` con key art ufficiale di qualità o screenshot reali catturati da Unreal Engine. L'artwork corrente è una composizione vettoriale originale di **placeholder**, non un'immagine del gioco. Non ripubblicare immagini di titoli Rockstar/Epic come se fossero tue.
 
-## Note sulla pubblicazione
+## Stato
 
-STRYKE e VALCY Launcher sono indicati correttamente come **in sviluppo / in preparazione**. Non sono inventate date di lancio, prezzi, requisiti, recensioni, screenshot di gameplay o promesse di funzionalità già completate.
-
-L'interfaccia è stata verificata a livello di struttura e collegamenti del repository, ma non è stata ancora eseguita una prova visiva completa su browser e dispositivi reali. 
+Progetto statico caricato su GitHub e struttura/collegamenti verificati. Non abbiamo ancora confermato il rendering reale su browser o un installer pubblico. Non c'è backend, account o store/e-commerce.
