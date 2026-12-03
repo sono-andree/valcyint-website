@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="t"><title id="t">VALCY Games</title>
+<g fill="none" fill-rule="evenodd">
+<path fill="#f3f4f6" d="M12 30h43l50 91 45-91h43l-88 160z"/>
+<path fill="#db1828" d="M151 30h93l-21 34h-54l-36 58-19-34zm-16 96h81l-17 30h-46l-17 32h-41z"/>
+<path fill="#f3f4f6" d="M285 42h40l37 95 39-95h40l-61 135h-35zm167 0h38l65 135h-40l-11-25h-65l-11 25h-39zm21 39-20 45h39zm92-39h38v100h84v35H565zm128 67c0-40 29-69 70-69h78v35h-74c-22 0-35 14-35 34 0 21 13 34 35 34h74v34h-78c-41 0-70-29-70-68zm130-67h43l29 46 28-46h43l-52 82v53h-38v-53z"/>
+<path fill="#db1828" d="M460 198h75v5h-75zm283 0h83v5h-83z"/>
+<text x="550" y="207" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="30" fill="#db1828" letter-spacing="3">GAMES</text>
+</g></svg>
