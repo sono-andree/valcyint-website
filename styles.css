@@ -736,3 +736,29 @@ html:has(.image-dialog[open]) { overflow: hidden; }
 .brand-wordmark span, .studio-wordmark span { color: var(--accent, #f04832); }
 .studio-wordmark { font-size: clamp(45px, 7vw, 110px); flex-wrap: wrap; justify-content: center; padding: 18px; }
 .news-wordmark { font-size: clamp(19px, 2.4vw, 32px); }
+
+/* VALCY Games logo image sizing across screen sizes */
+.brand img.brand-logo-img {
+  display:block;
+  width:clamp(142px, 16vw, 198px);
+  height:auto;
+  max-width:100%;
+  object-fit:contain;
+}
+.studio-art img.studio-logo-img {
+  display:block;
+  width:min(80%, 700px);
+  height:auto;
+  max-height:72%;
+  object-fit:contain;
+}
+.news-media img.news-logo-img {
+  display:block;
+  width:min(76%, 310px);
+  height:auto;
+  object-fit:contain;
+}
+@media (max-width: 600px) {
+  .brand img.brand-logo-img { width:146px; }
+  .studio-art img.studio-logo-img { width:83%; }
+}
